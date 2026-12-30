@@ -1,0 +1,16 @@
+valheim-world-backup
+valheim-world
+world-backup
+resource-counters
+base-checklist
+crafting-queue
+raid-log
+saved-profiles
+quick-restore
+valheim
+valheim-windows
+valheim-tool
+valheim-world-windows
+valheim-world-tool
+valheim-save-editor
+valheim-config-editor

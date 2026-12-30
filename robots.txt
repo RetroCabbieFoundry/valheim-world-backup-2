@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://retrocabbiefoundry.github.io/valheim-world-backup-2/sitemap.xml
